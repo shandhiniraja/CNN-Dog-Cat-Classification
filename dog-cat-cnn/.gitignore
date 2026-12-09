@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Dataset splits & raw images (large files)
+dataset/raw/*
+!dataset/raw/.gitkeep
+dataset/train/
+dataset/val/
+dataset/test/
+
+# Optional: ignore large trained weights if >100MB for GitHub
+# models/*.keras
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
