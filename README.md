@@ -1,4 +1,4 @@
-# PawsAI Studio — Dog vs Cat Image Classification Using a Three-Layer CNN
+# PawsAI Studio — Dog vs Cat Image Classification using a Three-Layer CNN
 
 ## 1. Project Overview
 A full-stack deep learning application that classifies images as **Dog** or **Cat** using a custom **Convolutional Neural Network (CNN) with exactly three convolutional layers**, built with TensorFlow/Keras and served via an industry-style Streamlit dashboard.
